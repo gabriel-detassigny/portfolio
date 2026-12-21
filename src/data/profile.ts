@@ -31,6 +31,10 @@ export const skills = [
 		group: { en: 'Frontend', fr: 'Frontend' },
 		items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS / Sass', 'Core Web Vitals'],
 	},
+	{
+		group: { en: 'AI', fr: 'IA' },
+		items: ['MCP servers (Python)', 'Claude Code', 'Agent skills', 'LLM APIs'],
+	},
 	{ group: { en: 'Data', fr: 'Données' }, items: ['MySQL', 'PostgreSQL', 'MongoDB', 'SQLite'] },
 	{
 		group: { en: 'Testing', fr: 'Tests' },

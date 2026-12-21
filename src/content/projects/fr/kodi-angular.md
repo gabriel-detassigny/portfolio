@@ -4,7 +4,7 @@ kind: Application web
 summary: Une télécommande et un navigateur de médias responsive pour le media center Kodi, avec AngularJS et WebSockets.
 repo: gabriel-detassigny/kodi-angular
 tags: [JavaScript, AngularJS, WebSockets, Bootstrap]
-order: 8
+order: 9
 featured: false
 ---
 

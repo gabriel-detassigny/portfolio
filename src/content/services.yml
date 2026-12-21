@@ -31,8 +31,18 @@
     fr: API REST, intégrations et outils en ligne de commande avec Symfony, API Platform ou PHP natif.
   proof: payg-utility-calculator
 
-- id: performance
+- id: ai-integrations
   order: 4
+  title:
+    en: AI integrations
+    fr: Intégrations IA
+  description:
+    en: MCP servers that give AI assistants such as Claude safe access to your own systems and data, with tests and CI.
+    fr: Serveurs MCP qui donnent aux assistants IA comme Claude un accès sécurisé à vos propres systèmes et données, avec tests et CI.
+  proof: paperless-mcp
+
+- id: performance
+  order: 5
   title:
     en: Performance & code audits
     fr: Audits de performance et de code
@@ -41,7 +51,7 @@
     fr: Core Web Vitals, requêtes lentes et revue de la qualité du code, sous forme de liste de corrections priorisées.
 
 - id: maintenance
-  order: 5
+  order: 6
   title:
     en: Maintenance
     fr: Maintenance

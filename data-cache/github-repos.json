@@ -1,13 +1,18 @@
 {
+	"gabriel-detassigny/paperless-mcp": {
+		"stars": 0,
+		"language": "Python",
+		"pushedAt": "2026-12-21T11:57:29Z"
+	},
 	"gabriel-detassigny/cherrylift": {
 		"stars": 0,
 		"language": "PHP",
-		"pushedAt": "2026-10-26T23:58:46Z"
+		"pushedAt": "2026-12-14T23:55:07Z"
 	},
 	"gabriel-detassigny/eutopia-theme": {
 		"stars": 0,
 		"language": "PHP",
-		"pushedAt": "2026-10-22T09:04:39Z"
+		"pushedAt": "2026-12-01T09:40:11Z"
 	},
 	"gabriel-detassigny/psychopenhars": {
 		"stars": 0,
@@ -17,12 +22,12 @@
 	"gabriel-detassigny/payg-utility-calculator": {
 		"stars": 0,
 		"language": "PHP",
-		"pushedAt": "2026-10-20T08:44:41Z"
+		"pushedAt": "2026-12-02T07:33:58Z"
 	},
 	"gabriel-detassigny/simple-blog": {
 		"stars": 8,
 		"language": "PHP",
-		"pushedAt": "2026-10-12T15:18:06Z"
+		"pushedAt": "2026-11-03T09:56:00Z"
 	},
 	"gabriel-detassigny/kodi-angular": {
 		"stars": 15,

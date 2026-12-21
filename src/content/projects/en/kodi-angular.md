@@ -4,7 +4,7 @@ kind: Web app
 summary: A responsive remote control and media browser for the Kodi media center, built with AngularJS and WebSockets.
 repo: gabriel-detassigny/kodi-angular
 tags: [JavaScript, AngularJS, WebSockets, Bootstrap]
-order: 8
+order: 9
 featured: false
 ---
 

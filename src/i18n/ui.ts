@@ -74,7 +74,7 @@ export const ui = {
 		'cv.title': 'CV',
 		'cv.profile': 'Profile',
 		'cv.profileText':
-			'Staff engineer who has built WordPress platforms for Twitch and BBC Good Food. Full-stack with backend depth, and product-owner experience setting priorities for client teams.',
+			'Staff engineer and product owner who has built WordPress platforms for Twitch and BBC Good Food. Full-stack with backend depth, and experience setting priorities for client teams. Combines both to steer coding agents towards the right product, and builds AI tooling such as MCP servers and agent skills.',
 		'cv.experience': 'Experience',
 		'cv.skills': 'Skills',
 		'cv.interests': 'Interests',
@@ -155,7 +155,7 @@ export const ui = {
 		'cv.title': 'CV',
 		'cv.profile': 'Profil',
 		'cv.profileText':
-			'Staff Engineer qui a conçu des plateformes WordPress pour Twitch et BBC Good Food. Profil full-stack avec une solide expertise backend, et une expérience de product owner pour fixer les priorités des équipes sur des projets clients.',
+			"Staff Engineer et product owner qui a conçu des plateformes WordPress pour Twitch et BBC Good Food. Profil full-stack avec une solide expertise backend, et une expérience de la priorisation pour des équipes sur des projets clients. Combine les deux pour orienter les agents de code vers le bon produit, et développe de l'outillage IA comme des serveurs MCP et des skills d'agents.",
 		'cv.experience': 'Expérience',
 		'cv.skills': 'Compétences',
 		'cv.interests': "Centres d'intérêt",

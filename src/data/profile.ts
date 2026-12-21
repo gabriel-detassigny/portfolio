@@ -33,7 +33,7 @@ export const skills = [
 	},
 	{
 		group: { en: 'AI', fr: 'IA' },
-		items: ['MCP servers (Python)', 'Claude Code', 'Agent skills', 'LLM APIs'],
+		items: ['MCP servers (Python)', 'Claude Code', 'Agent skills'],
 	},
 	{ group: { en: 'Data', fr: 'Données' }, items: ['MySQL', 'PostgreSQL', 'MongoDB', 'SQLite'] },
 	{

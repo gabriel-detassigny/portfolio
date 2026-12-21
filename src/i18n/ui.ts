@@ -15,9 +15,9 @@ export const ui = {
 		'nav.otherLanguage': 'Français',
 		'nav.skip': 'Skip to content',
 		'theme.toggle': 'Toggle dark mode',
-		'hero.role': 'Staff Engineer · PHP, Symfony & WordPress · since {start}',
+		'hero.role': 'Staff Engineer & Product Owner · since {start}',
 		'hero.pitch':
-			"I build and maintain web platforms for publishers and product teams, from REST APIs and headless WordPress to Gutenberg blocks and Core Web Vitals work. I'm based in Poitiers, France, and have worked remotely with teams in Dublin, London and beyond.",
+			"I build web platforms for publishers and product teams, from headless WordPress to multisite migrations, as an engineer and as a product owner. Now that coding agents write more of the code, that combination matters: I know what to build and why, and I steer what the agents produce in that direction. I also build AI tooling myself, such as MCP servers and agent skills. I'm based in Poitiers, France, after working in Paris, Dublin and London.",
 		'hero.employers.label': 'For employers',
 		'hero.employers.title': 'Hiring a senior engineer?',
 		'hero.employers.text':
@@ -96,9 +96,9 @@ export const ui = {
 		'nav.otherLanguage': 'English',
 		'nav.skip': 'Aller au contenu',
 		'theme.toggle': 'Activer ou désactiver le mode sombre',
-		'hero.role': 'Staff Engineer · PHP, Symfony & WordPress · depuis {start}',
+		'hero.role': 'Staff Engineer & Product Owner · depuis {start}',
 		'hero.pitch':
-			"Je conçois et maintiens des plateformes web pour des éditeurs de presse et des équipes produit : API REST, WordPress headless, blocs Gutenberg et optimisation des Core Web Vitals. Basé à Poitiers, j'ai travaillé à distance avec des équipes à Dublin, Londres et ailleurs.",
+			"Je conçois des plateformes web pour des éditeurs de presse et des équipes produit, du WordPress headless aux migrations multisites, en tant qu'ingénieur et en tant que product owner. Maintenant que les agents de code écrivent une part croissante du code, ce double profil compte : je sais quoi construire et pourquoi, et j'oriente ce que produisent les agents dans cette direction. Je développe aussi moi-même de l'outillage IA, comme des serveurs MCP et des skills d'agents. Je suis basé à Poitiers, après avoir travaillé à Paris, Dublin et Londres.",
 		'hero.employers.label': 'Recruteurs',
 		'hero.employers.title': 'Vous recrutez un développeur senior ?',
 		'hero.employers.text':
